@@ -16,3 +16,6 @@
 *.lck
 **.lck
 *.log
+*.stl
+*.step
+*.glb
