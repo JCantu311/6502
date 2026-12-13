@@ -6,10 +6,11 @@ L         = $28                        ; Hex value parsing Low
 H         = $29                        ; Hex value parsing High
 YSAV      = $2A                        ; Used to see if hex value is given
 MODE      = $2B                        ; $00=XAM, $7F=STOR, $AE=BLOCK XAM
-KEYBOARD  = keyboard1
-BUFFER_IN = READ_PTR
+BUFFER_IN = MON_LINE                   ; Monitor's own 128-byte line buffer ($0280-$02FF)
 SCRN_OUT  = $B011
 WOZMON:
+                CLD                    ; Clear decimal arithmetic mode.
+                LDA     #$1B           ; Begin with escape (prints "\" and a new line).
 NOTCR:
                 CMP     #$08           ; Backspace key?
                 BEQ     BACKSPACE      ; Yes.
@@ -31,10 +32,7 @@ BACKSPACE:      DEY                    ; Back up text index.
                 BMI     GETLINE        ; Beyond start of line, reinitialize.
 
 NEXTCHAR:
-                LDA     BUFFER_SIZE    ; Check status.
-                CMP     #0             ; Key ready?
-                BEQ     NEXTCHAR       ; Loop until ready.
-                LDA     KEYBOARD       ; Load character. B7 will be '0'.
+                JSR     MON_GETC       ; Wait for a key from the kernel (ASCII, uppercased).
                 STA     BUFFER_IN,Y    ; Add to text buffer.
                 JSR     ECHO           ; Display character.
                 CMP     #$0D           ; CR?

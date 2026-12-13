@@ -13,3 +13,6 @@
 **.obj
 */*.txt
 */**.txt
+*.lck
+**.lck
+*.log

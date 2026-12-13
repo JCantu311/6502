@@ -147,11 +147,11 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.1,
+        "min_clearance": 0.2,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.0,
+        "min_copper_edge_clearance": 0.3,
         "min_groove_width": 0.0,
-        "min_hole_clearance": 0.1,
+        "min_hole_clearance": 0.25,
         "min_hole_to_hole": 0.25,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
@@ -161,8 +161,8 @@
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.3,
         "min_track_width": 0.25,
-        "min_via_annular_width": 0.01,
-        "min_via_diameter": 0.2,
+        "min_via_annular_width": 0.1,
+        "min_via_diameter": 0.5,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -525,8 +525,27 @@
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.25,
         "tuning_profile": "",
-        "via_diameter": 0.25,
+        "via_diameter": 0.6,
         "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Power",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
         "wire_width": 6
       }
     ],
@@ -537,504 +556,12 @@
     "netclass_assignments": null,
     "netclass_patterns": [
       {
-        "netclass": "Default",
-        "pattern": "GND"
-      },
-      {
-        "netclass": "Default",
+        "netclass": "Power",
         "pattern": "VCC"
       },
       {
-        "netclass": "Default",
-        "pattern": "Net-(C6-Pad1)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(C7-Pad1)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(C8-Pad1)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(J1-Pad4)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(J1-Pad3)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(J1-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(R1-Pad1)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(R2-Pad1)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(R3-Pad1)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(R4-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(U1-Pad42)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Reset"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Row_0"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Row_1"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Row_2"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Row_3"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Row_4"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Row_5"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Row_6"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Col_0"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Col_1"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Col_2"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Col_3"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Col_4"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Col_5"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Col_6"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Col_7"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Col_8"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Col_9"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Col_10"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Col_11"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Col_12"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Col_13"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Col_14"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Col_15"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Col_16"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "/Col_17"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D0-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D1-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D2-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D3-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D4-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D5-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D6-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D7-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D8-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D9-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D10-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D11-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D12-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D13-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D14-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D15-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D16-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D17-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D18-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D19-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D20-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D21-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D22-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D23-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D24-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D25-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D26-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D27-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D28-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D29-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D30-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D31-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D32-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D33-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D34-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D35-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D36-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D37-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D38-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D39-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D40-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D41-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D42-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D43-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D44-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D45-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D46-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D47-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D48-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D49-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D50-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D51-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D52-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D53-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D54-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D55-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D56-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D57-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D58-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D59-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D60-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D61-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D62-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D63-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D64-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D65-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D66-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D67-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D68-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D69-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D70-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D71-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D72-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D73-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D74-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D75-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D76-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D77-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D78-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D79-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D80-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D81-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D82-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D83-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "Net-(D84-Pad2)"
-      },
-      {
-        "netclass": "Default",
-        "pattern": "UNKNOWN"
+        "netclass": "Power",
+        "pattern": "GND"
       }
     ]
   },

@@ -6,7 +6,8 @@
 ; RAM is mapped as thus:
 ; 1.   Zeropage:                                      $0000-$00FF
 ; 2.   Stack:                                         $0100-$01FF
-; 3.   Input Buffer:                                  $0200-$02FF
+; 3.   Input Buffer:                                  $0200-$027F
+;      Monitor Line Buffer:                           $0280-$02FF
 ; 4.   Usable Ram:                                    $0300-$AFFF
 
 ; I/O Devices mapped as thus:
@@ -44,7 +45,8 @@
   .include "zeropage.s"
 .segment "STACK"
 .segment "INPUT_BUFFER"
-BUFFER: .res $100           ;Input Buffer
+BUFFER: .res $80            ;Input Buffer (kernel key ring, $0200-$027F)
+MON_LINE: .res $80          ;Monitor line buffer ($0280-$02FF)
 
 .segment "RAM"
 .segment "IO"
