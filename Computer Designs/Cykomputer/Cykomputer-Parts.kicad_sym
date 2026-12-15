@@ -12,6 +12,7 @@
 			(at -11.43 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23,6 +24,7 @@
 			(at 6.35 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -88,8 +90,8 @@
 		)
 		(symbol "CH376S_0_1"
 			(rectangle
-				(start -11.43 19.05)
-				(end 11.43 -31.75)
+				(start -11.43 22.86)
+				(end 11.43 -27.94)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -101,7 +103,7 @@
 		)
 		(symbol "CH376S_1_1"
 			(pin output line
-				(at -15.24 -7.62 0)
+				(at -15.24 -3.81 0)
 				(length 3.81)
 				(name "~{INT}"
 					(effects
@@ -119,7 +121,7 @@
 				)
 			)
 			(pin input line
-				(at -15.24 15.24 0)
+				(at -15.24 19.05 0)
 				(length 3.81)
 				(name "RSTI"
 					(effects
@@ -137,9 +139,9 @@
 				)
 			)
 			(pin input line
-				(at -15.24 -2.54 0)
+				(at -15.24 1.27 0)
 				(length 3.81)
-				(name "~{SPI}"
+				(name "~{WR}"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -155,9 +157,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at -15.24 -15.24 0)
+				(at -15.24 -11.43 0)
 				(length 3.81)
-				(name "TXD"
+				(name "~{RD}"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -173,9 +175,9 @@
 				)
 			)
 			(pin input line
-				(at -15.24 -12.7 0)
+				(at -15.24 -8.89 0)
 				(length 3.81)
-				(name "RXD"
+				(name "TxD"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -191,7 +193,25 @@
 				)
 			)
 			(pin input line
-				(at 15.24 7.62 180)
+				(at -13.97 -19.05 0)
+				(length 2.54)
+				(name "RxD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 15.24 11.43 180)
 				(length 3.81)
 				(name "SD_DI"
 					(effects
@@ -209,7 +229,7 @@
 				)
 			)
 			(pin input line
-				(at -13.97 -17.78 0)
+				(at -13.97 -13.97 0)
 				(length 2.54)
 				(name "A0"
 					(effects
@@ -227,7 +247,7 @@
 				)
 			)
 			(pin passive line
-				(at 2.54 22.86 270)
+				(at 2.54 26.67 270)
 				(length 3.81)
 				(name "V3"
 					(effects
@@ -245,7 +265,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 15.24 180)
+				(at 15.24 19.05 180)
 				(length 3.81)
 				(name "UD+"
 					(effects
@@ -263,7 +283,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 12.7 180)
+				(at 15.24 16.51 180)
 				(length 3.81)
 				(name "UD-"
 					(effects
@@ -281,7 +301,7 @@
 				)
 			)
 			(pin power_in line
-				(at 0 -35.56 90)
+				(at 0 -31.75 90)
 				(length 3.81)
 				(name "GND"
 					(effects
@@ -299,7 +319,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -25.4 180)
+				(at 15.24 -21.59 180)
 				(length 3.81)
 				(name "XI"
 					(effects
@@ -317,7 +337,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -27.94 180)
+				(at 15.24 -24.13 180)
 				(length 3.81)
 				(name "XO"
 					(effects
@@ -335,7 +355,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 13.97 -21.59 180)
+				(at 13.97 -17.78 180)
 				(length 2.54)
 				(name "D0"
 					(effects
@@ -353,7 +373,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 13.97 -19.05 180)
+				(at 13.97 -15.24 180)
 				(length 2.54)
 				(name "D1"
 					(effects
@@ -371,7 +391,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 13.97 -16.51 180)
+				(at 13.97 -12.7 180)
 				(length 2.54)
 				(name "D2"
 					(effects
@@ -388,10 +408,10 @@
 					)
 				)
 			)
-			(pin input line
-				(at -15.24 2.54 0)
-				(length 3.81)
-				(name "~{SCS}"
+			(pin bidirectional line
+				(at 13.97 -10.16 180)
+				(length 2.54)
+				(name "~{SCS}/D3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -407,27 +427,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at 13.97 -13.97 180)
+				(at 13.97 -7.62 180)
 				(length 2.54)
-				(name "D3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "18"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at -13.97 -10.16 0)
-				(length 2.54)
-				(name "BZ"
+				(name "BZ/D4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -443,27 +445,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at 13.97 -11.43 180)
+				(at 13.97 -5.08 180)
 				(length 2.54)
-				(name "D4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "19"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -15.24 5.08 0)
-				(length 3.81)
-				(name "SCK"
+				(name "SCK/D5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -479,27 +463,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at 13.97 -8.89 180)
+				(at 13.97 -2.54 180)
 				(length 2.54)
-				(name "D5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "20"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -15.24 10.16 0)
-				(length 3.81)
-				(name "SDI"
+				(name "SDI/D6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -515,45 +481,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at 13.97 -6.35 180)
+				(at 13.97 0 180)
 				(length 2.54)
-				(name "D6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "21"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin tri_state line
-				(at -15.24 7.62 0)
-				(length 3.81)
-				(name "SDO"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "22"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin bidirectional line
-				(at 13.97 -3.81 180)
-				(length 2.54)
-				(name "D7"
+				(name "SDO/D7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -569,7 +499,7 @@
 				)
 			)
 			(pin open_collector line
-				(at 15.24 0 180)
+				(at 15.24 3.81 180)
 				(length 3.81)
 				(name "SD_CS"
 					(effects
@@ -586,10 +516,28 @@
 					)
 				)
 			)
-			(pin output line
-				(at 15.24 5.08 180)
+			(pin open_collector line
+				(at -15.24 13.97 0)
 				(length 3.81)
-				(name "SD_DO"
+				(name "~{ACT}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 15.24 8.89 180)
+				(length 3.81)
+				(name "SD_DO/RST"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -605,7 +553,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 2.54 180)
+				(at 15.24 6.35 180)
 				(length 3.81)
 				(name "SD_CK"
 					(effects
@@ -623,9 +571,9 @@
 				)
 			)
 			(pin input line
-				(at -13.97 -20.32 0)
+				(at -13.97 -16.51 0)
 				(length 2.54)
-				(name "PCS"
+				(name "~{PCS}"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -641,7 +589,7 @@
 				)
 			)
 			(pin power_in line
-				(at -2.54 22.86 270)
+				(at -2.54 26.67 270)
 				(length 3.81)
 				(name "VCC"
 					(effects
