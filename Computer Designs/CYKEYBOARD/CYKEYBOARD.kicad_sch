@@ -9278,16 +9278,6 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 238.76) (xy 190.5 238.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7da37330-fc31-4458-a67e-bd7cc3b18514")
-	)
-	(wire
-		(pts
 			(xy 232.41 220.98) (xy 232.41 214.63)
 		)
 		(stroke
@@ -9505,16 +9495,6 @@
 			(type default)
 		)
 		(uuid "96ccac3b-7743-490a-aeb3-3551acf51552")
-	)
-	(wire
-		(pts
-			(xy 223.52 238.76) (xy 232.41 238.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9a51957e-4a78-45a8-9579-945542ba5b95")
 	)
 	(wire
 		(pts
@@ -10496,7 +10476,7 @@
 		)
 		(uuid "02258e5a-2acc-4428-9362-5f441ae1200f")
 	)
-	(label "Col_0"
+	(label "SHIFT_N"
 		(at 43.18 85.09 180)
 		(effects
 			(font
@@ -10827,7 +10807,7 @@
 		(uuid "0fe6de76-8533-4e3c-a003-27d3ff7e24ac")
 	)
 	(label "VCC"
-		(at 232.41 238.76 0)
+		(at 223.52 238.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10847,7 +10827,7 @@
 		(uuid "121e926c-7d7f-48ac-8a53-005d85433d94")
 	)
 	(label "VCC"
-		(at 199.39 238.76 0)
+		(at 190.5 238.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10885,6 +10865,16 @@
 			(justify left bottom)
 		)
 		(uuid "13521084-de54-4537-9caa-6138f590322d")
+	)
+	(label "RST"
+		(at 199.39 238.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "13d648d5-5ad3-433d-b74a-8ba2d26748e0")
 	)
 	(label "RDY"
 		(at 26.67 157.48 90)
@@ -11436,6 +11426,16 @@
 		)
 		(uuid "2dfdd2e6-d699-41e1-b2b9-920aec87dc28")
 	)
+	(label "VCC"
+		(at 411.48 316.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2e0ca4e2-7123-40d9-aee8-d3b5f5be3467")
+	)
 	(label "Col_6"
 		(at 160.02 59.69 180)
 		(effects
@@ -11736,6 +11736,16 @@
 		)
 		(uuid "3afa6c63-2944-4deb-a27a-b530eac32957")
 	)
+	(label "VCC"
+		(at 381 316.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3b1efdae-aaf7-4984-86fd-eda76ad28ef4")
+	)
 	(label "PAUSE_LED"
 		(at 240.03 228.6 0)
 		(effects
@@ -11986,7 +11996,7 @@
 		)
 		(uuid "46a1dac0-d831-44c2-a71d-b7883539f253")
 	)
-	(label "Col_0"
+	(label "SHIFT_N"
 		(at 217.17 219.71 0)
 		(effects
 			(font
@@ -12115,6 +12125,16 @@
 			(justify left bottom)
 		)
 		(uuid "4c0c92b1-2175-45b8-8f82-65f79b50ce5e")
+	)
+	(label "SHIFT_N"
+		(at 381 323.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4c80978c-77ea-408b-9307-e86969861a9f")
 	)
 	(label "Col_15"
 		(at 363.22 59.69 180)
@@ -12356,7 +12376,7 @@
 		)
 		(uuid "57bd411f-70f8-4a90-99ea-2d12d46dc400")
 	)
-	(label "VCC"
+	(label "SHIFT_N"
 		(at 355.6 180.34 0)
 		(effects
 			(font
@@ -12545,6 +12565,16 @@
 			(justify right bottom)
 		)
 		(uuid "5e785469-0c6e-41f9-bba7-442d943d05fa")
+	)
+	(label "NMI"
+		(at 411.48 323.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5edd7587-bb2c-497c-b3f8-4147473456fe")
 	)
 	(label "VCC"
 		(at 132.08 317.5 90)
@@ -12746,7 +12776,7 @@
 		)
 		(uuid "68d14c08-bdef-4dc9-a5cc-2c6cf897069a")
 	)
-	(label "Col_0"
+	(label "SHIFT_N"
 		(at 297.18 85.09 180)
 		(effects
 			(font
@@ -13345,6 +13375,16 @@
 			(justify left bottom)
 		)
 		(uuid "82d26040-3241-4732-a3b6-89769eef6b9a")
+	)
+	(label "VCC"
+		(at 396.24 316.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8325aaab-1b3d-4ca4-afb6-fd5d01b3c4cf")
 	)
 	(label "Col_2"
 		(at 504.19 74.93 0)
@@ -14456,7 +14496,7 @@
 		)
 		(uuid "b1a1c2a3-a5c4-4639-8ad7-49959a918c07")
 	)
-	(label "Row_4"
+	(label "SHIFT_N"
 		(at 217.17 222.25 0)
 		(effects
 			(font
@@ -14776,7 +14816,7 @@
 		)
 		(uuid "c03fbf75-ae7a-47dd-bf29-29a2a16dda17")
 	)
-	(label "Row_4"
+	(label "SHIFT_N"
 		(at 299.72 85.09 0)
 		(effects
 			(font
@@ -14976,6 +15016,16 @@
 		)
 		(uuid "cb561af3-81b4-4dbb-bf01-ff87491b7f3b")
 	)
+	(label "RST"
+		(at 232.41 238.76 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cbe47aa4-186b-4c22-96e9-366e8ddb648f")
+	)
 	(label "EO0"
 		(at 335.28 233.68 90)
 		(effects
@@ -15005,6 +15055,16 @@
 			(justify right bottom)
 		)
 		(uuid "ce5b6acd-b867-4c38-85e8-eb5387dac17c")
+	)
+	(label "RST"
+		(at 396.24 323.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ce631e5d-10a8-4fbe-a7fe-2d64bf1fc419")
 	)
 	(label "Row_1"
 		(at 365.76 46.99 0)
@@ -15256,7 +15316,7 @@
 		)
 		(uuid "d9d6e8b7-bf02-45e0-bbf0-0278fed1c7b6")
 	)
-	(label "Col_12"
+	(label "Col_13"
 		(at 289.56 97.79 180)
 		(effects
 			(font
@@ -15786,7 +15846,7 @@
 		)
 		(uuid "f180e4f0-0f76-4c75-b60e-01f03679f5bd")
 	)
-	(label "Row_4"
+	(label "SHIFT_N"
 		(at 45.72 85.09 0)
 		(effects
 			(font
@@ -17984,7 +18044,7 @@
 				)
 			)
 		)
-		(property "Value" "74LS107"
+		(property "Value" "74HC107"
 			(at 199.39 223.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24263,7 +24323,7 @@
 				)
 			)
 		)
-		(property "Value" "74LS107"
+		(property "Value" "74HC107"
 			(at 232.41 223.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25327,7 +25387,7 @@
 				)
 			)
 		)
-		(property "Value" "74LS107"
+		(property "Value" "74HC107"
 			(at 285.75 270.51 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33313,6 +33373,85 @@
 		)
 	)
 	(symbol
+		(lib_id "PCM_SL_Resistors:10k")
+		(at 396.24 320.04 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8acda9e1-6e04-4ee0-a411-11a0ff3c45cd")
+		(property "Reference" "R125"
+			(at 398.78 318.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 398.78 321.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 396.24 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 396.24 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Pull-up: RST, keeps U8 reset inputs defined when J2 is unplugged"
+			(at 396.24 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "07a6cca8-7835-4e73-a07d-a4e48bffff34")
+		)
+		(pin "2"
+			(uuid "76db2637-dd15-4d7b-950f-daa503ca9d7c")
+		)
+		(instances
+			(project "CYKEYBOARD"
+				(path "/eec78492-9332-4d17-adc9-870aaa031419"
+					(reference "R125")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D")
 		(at 238.76 81.28 270)
 		(unit 1)
@@ -36298,6 +36437,85 @@
 			(project "CYKEYBOARD"
 				(path "/eec78492-9332-4d17-adc9-870aaa031419"
 					(reference "K73")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_SL_Resistors:10k")
+		(at 381 320.04 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9d4e70fb-b7cf-4f2b-b8fe-4b06c6dcb835")
+		(property "Reference" "R124"
+			(at 383.54 318.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 383.54 321.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 381 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 381 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Pull-up: SHIFT_N (Shift keys and Shift Lock to BIT7)"
+			(at 381 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f1a57cfb-34d8-4ecf-bf4c-9d9e73b52284")
+		)
+		(pin "2"
+			(uuid "2e875c17-a5bd-47e3-b525-c193d3434825")
+		)
+		(instances
+			(project "CYKEYBOARD"
+				(path "/eec78492-9332-4d17-adc9-870aaa031419"
+					(reference "R124")
 					(unit 1)
 				)
 			)
@@ -39348,7 +39566,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "74LS240"
+		(property "Value" "74HC240"
 			(at 346.0181 167.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44092,6 +44310,85 @@
 			(project "CYKEYBOARD"
 				(path "/eec78492-9332-4d17-adc9-870aaa031419"
 					(reference "D176")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_SL_Resistors:10k")
+		(at 411.48 320.04 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e9de2755-af2d-4db7-beae-3441e4cb77da")
+		(property "Reference" "R126"
+			(at 414.02 318.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 414.02 321.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 411.48 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 411.48 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Pull-up: NMI, the keyboard only pulls it low through D204"
+			(at 411.48 320.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "720f87ab-5347-490f-98c5-34501476218e")
+		)
+		(pin "2"
+			(uuid "2f566455-6cfc-4dd5-ba78-37a21e499939")
+		)
+		(instances
+			(project "CYKEYBOARD"
+				(path "/eec78492-9332-4d17-adc9-870aaa031419"
+					(reference "R126")
 					(unit 1)
 				)
 			)

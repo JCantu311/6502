@@ -179,6 +179,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -190,6 +191,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -201,6 +203,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -486,6 +489,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -552,8 +556,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": [
       {
         "netclass": "Power",
@@ -748,7 +752,7 @@
         "uuid": "eec78492-9332-4d17-adc9-870aaa031419"
       }
     ],
-    "used_designators": "Y1,Q1-2,U1,U3-6,U8-17,#FLG1-2,R2-86,R98-145,J4,H5-10,SW1-8,D1-12,D97-241,C1-85,C97-105",
+    "used_designators": "#FLG1-2,C1-85,C97-105,D1-12,D97-241,H5-10,J4,Q1-2,R2-86,R98-145,SW1-8,U1,U3-6,U8-17,Y1",
     "variants": []
   },
   "sheets": [
