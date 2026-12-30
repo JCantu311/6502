@@ -1,0 +1,16 @@
+Here is where I'll write my plans for things that are yet to be implemented:
+
+Addressing: 
+I want to use a simple DIP-package PLD for the uppermost level of memory addressing (RAM, high and low; I/O; ROM), then use a PLCC-package CPLD to decode the I/O block, since its so complex. 
+
+Graphics: 
+I want an integrated ASCII dumb terminal, then I have the graphics adapter slot on the motherboard that accepts a soon-to-be-designed custom video adapter, with my plan to use an FPGA with an external SRAM for the framebuffer, as well as another one for input buffer, variables, sprites, etc. The FPGA would either boot from an external EEPROM, or use an internal EEPROM. The graphics slot would support 80x30 text mode, 256x240 bitmap with a 10MHz pixel clock (as a downscaled 640x480 resolution), hardware sprites, and likely use a VGA connector, although it could theoretically support HDMI, DP, DVI, etc. The integrated graphics would use a composite video output. 
+
+Joysticks:
+I am in the proccess of adding 2, semi-Atari-compatible joystick ports to use proper joysticks for games.
+
+Cartridges:
+I intend for the system to be able to boot from the cartridges, since the system has 2 independent cartridge slots. The serial cartridge does not have a cartridge detect pin, however, so the BIOS will need to read from a header on the serial cartridge and match that to expected values to verify there is a cartridge inserted. However, the parallel cartridge will have a detect pin, and the BIOS will simply verify that detect, then bank the motherboard ROM out for the cartridge ROM after initializing the computer's hardware. 
+
+Sound:
+The computer uses a 6581 Sound Interface Device, and an SN76489AN running together. They output to a standard AUX port on the side of the motherboard. 

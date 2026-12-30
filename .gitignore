@@ -7,12 +7,12 @@
 **/bin/*
 *.cyk
 *.o
-*.txt
-**.txt
 *.obj
-**.obj
-*/*.txt
-*/**.txt
+# **.obj
+# *.txt
+# **.txt
+# */*.txt
+# */**.txt
 *.lck
 **.lck
 *.log
